@@ -7,3 +7,4 @@ Rodar as migrações:
 ```
 yarn sequelize db:migrate 
 ```
+Caso tenha instalado a base de dados em um docker com porta diferente, você tem que especificar a porta no database.js
